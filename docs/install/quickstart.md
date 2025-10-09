@@ -6,7 +6,7 @@ This section will just get you up and running as quickly as possible.
 To get up and running quickly, you can install everything with a single command:
 
 ```sh
-kubectl apply -f https://github.com/kubevirt-manager/kubevirt-manager/blob/main/kubernetes/bundled.yaml
+kubectl apply -f https://github.com/kubevirt-manager/kubevirt-manager/releases/download/v1.5.3/bundled-v1.5.3.yaml
 ```
 
 This will:   

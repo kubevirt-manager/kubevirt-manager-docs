@@ -44,7 +44,7 @@ metadata:
     namespace: kubevirt-manager
     labels:
     app: kubevirt-manager
-    kubevirt-manager.io/version: 1.5.2
+    kubevirt-manager.io/version: 1.5.3
     kubevirt-manager.io/managed: "true"
 data:
     basicauth.conf: |
@@ -77,7 +77,7 @@ metadata:
     namespace: kubevirt-manager
     labels:
     app: kubevirt-manager
-    kubevirt-manager.io/version: 1.5.2
+    kubevirt-manager.io/version: 1.5.3
     kubevirt-manager.io/managed: "true"
 data:
     .htpasswd: YWRtaW46JGFwcjEkYm1sWkVxZXokVFhiWjBVV1V2WWxNVEE4NXF6SW5kLwo=

@@ -1,6 +1,6 @@
 # Install: Details
 
-This section provides step-by-step instructions for installing kubevirt-manager manually, giving you full control over the resources being deployed.  
+This section provides step-by-step instructions for installing kubevirt-manager nightly version manually, giving you full control over the resources being deployed.  
     
 *Note:* You can check and edit each yaml file according to your needs.
 

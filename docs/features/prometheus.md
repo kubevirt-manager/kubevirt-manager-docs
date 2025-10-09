@@ -38,7 +38,7 @@ metadata:
     namespace: kubevirt-manager
     labels:
     app: kubevirt-manager
-    kubevirt-manager.io/version: 1.5.2
+    kubevirt-manager.io/version: 1.5.3
     kubevirt-manager.io/managed: "true"
 data:
     prometheus.conf: |
