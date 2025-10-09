@@ -15,7 +15,7 @@ metadata:
   namespace: kubevirt-manager
   labels:
     app: kubevirt-manager
-    kubevirt-manager.io/version: 1.5.2
+    kubevirt-manager.io/version: 1.5.3
 spec:
   ingressClassName: my-ingress-class
   tls:

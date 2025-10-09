@@ -18,6 +18,8 @@ To begin your journey with KubeVirt Manager, we recommend starting with our quic
     Follow this guide to get the application up and running in minutes.
 * **[Installation Details](install/details.md)**
     For more complex environments or specific requirements, check out our detailed installation steps.
+* **[Latest Release: 1.5.3](https://github.com/kubevirt-manager/kubevirt-manager/releases/tag/v1.5.3)**
+    For latest release details and sample yaml files.
 
 ---
 
