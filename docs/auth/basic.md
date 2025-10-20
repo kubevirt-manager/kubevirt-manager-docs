@@ -35,7 +35,7 @@ admin:$apr1$bmlZEqez$TXbZ0UWUvYlMTA85qzInd/
 
 ## 3. Creating the ConfigMap
 
-Create a `auth-basic.yaml` file:
+Create a `auth-config.yaml` file:
 ```yaml
 apiVersion: v1
 kind: ConfigMap
@@ -52,9 +52,9 @@ data:
     auth_basic_user_file /etc/nginx/secret.d/.htpasswd;
 ```
 
-Apply the `auth-basic.yaml` file:
+Apply the `auth-config.yaml` file:
 ```sh
-kubectl apply -f auth-basic.yaml
+kubectl apply -f auth-config.yaml
 ```
 
 ## 4. Encoding the .htpasswd File

@@ -47,7 +47,7 @@ data:
 You can find more configuration examples in the [oauth2-proxy Keycloak sample](https://github.com/oauth2-proxy/oauth2-proxy/blob/master/contrib/local-environment/oauth2-proxy-keycloak.cfg).
 
 ## 3. Configure NGINX to Use OAuth2
-Create a ConfigMap `oauth2-configmap.yaml` for the NGINX authentication configuration:  
+Create a ConfigMap `auth-config.yaml` for the NGINX authentication configuration:  
 ```yaml
 apiVersion: v1
 kind: ConfigMap
@@ -66,9 +66,9 @@ data:
     error_page 401 =403 https://kubevirt-manager.my-domain.com/oauth2/start?rd=https://$host$request_uri;
 ```
 
-Apply the `oauth2-configmap.yaml` file:
+Apply the `auth-config.yaml` file:
 ```sh
-kubectl apply -f oauth2-configmap.yaml
+kubectl apply -f auth-config.yaml
 ```
 
 ## 4. Restart kubevirt-manager
