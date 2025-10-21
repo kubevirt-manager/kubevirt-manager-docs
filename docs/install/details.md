@@ -9,6 +9,7 @@ This section provides step-by-step instructions for installing kubevirt-manager 
 ### Clone the Repo
 ```sh
 git clone https://github.com/kubevirt-manager/kubevirt-manager.git
+git checkout v1.5.3
 ```
 ### Create the Namespace
 ```sh
